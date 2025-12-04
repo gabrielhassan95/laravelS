@@ -71,3 +71,10 @@ php artisan key:generate
 
 Acesse o projeto
 [http://localhost:8989](http://localhost:8989)
+<<<<<<< HEAD
+=======
+
+# Curso de Laravel 11
+
+Atualizando maq. Local
+>>>>>>> d457da48e8df6323fa60d071d3e82ee7c9fcf549
